@@ -1,0 +1,3 @@
+学习一段时间的mongod了，因为很少用到这个，做个笔记以便日后复习。
+
+切入正题，环境搭建部分就略过了，网上资料很多。记录方式打算以mongdb driver for java ,springmvc_date ,和mongdb shell 三部分对比示例展出。新手出品，欢迎指正。
